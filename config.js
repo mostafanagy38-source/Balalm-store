@@ -1,0 +1,11 @@
+window.CONFIG={
+  adminEmail:"mostafa.nagy38@gmail.com",
+  firebase:{
+    apiKey:"AIzaSyAHVbVlUzdr-CKrJe1A4uNJX5XdJnzd8YY",
+    authDomain:"balalm-warehouse.firebaseapp.com",
+    projectId:"balalm-warehouse",
+    storageBucket:"balalm-warehouse.firebasestorage.app",
+    messagingSenderId:"431302634268",
+    appId:"1:431302634268:web:7a082987d626f0e1dc68d9"
+  }
+};
